@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code and IDE metadata
+.vscode/
+.idea/
+*.log
+
+venv/
+.env.env
