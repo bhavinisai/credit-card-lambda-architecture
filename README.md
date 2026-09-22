@@ -1,4 +1,4 @@
-# Banking System with Lambda Architecture
+# Real-Time Credit Card Transaction Risk and Validation System
 
 This project implements a **Banking System** using the **Lambda Architecture** model. It simulates a credit card transaction processing system that includes:
 
